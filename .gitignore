@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+data/day3.json
+data/day5.json
+data/day6/
+data/day7/
+data/pages.jsonl
+*.log
+*.log.[0-9]*
